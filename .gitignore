@@ -1,0 +1,8 @@
+# Ignore big and unnecessary files
+*.pt
+cloud_storage/
+__pycache__/
+venv/
+mycreds.txt
+client_secrets.json
+
